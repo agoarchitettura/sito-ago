@@ -291,3 +291,18 @@ main{display:block}
 .radar .r-punto{fill:var(--ottone)}
 .radar text{font-family:var(--testo);fill:var(--grafite)}
 .radar .r-valore{fill:var(--inchiostro);font-weight:600}
+
+/* Come lavoriamo: filo del percorso dal primo studio alla fine del cantiere */
+.percorso{display:flex;justify-content:space-between;gap:1rem;font-family:var(--mono);font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grafite);margin:0 0 .7rem}
+.passi.linea{position:relative;padding-top:1.6rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.passi.linea::before{content:"";position:absolute;left:0;right:6px;top:0;height:1px;background:var(--inchiostro)}
+.passi.linea::after{content:"";position:absolute;right:0;top:-4px;border-left:9px solid var(--inchiostro);border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.passi.linea div{border-top:0;padding-top:0;position:relative}
+.passi.linea div::before{content:"";position:absolute;left:0;top:calc(-1.6rem - 5px);width:11px;height:11px;border-radius:50%;background:var(--ottone);box-shadow:0 0 0 5px var(--carta)}
+@media(max-width:47.99rem){
+.percorso .fine{display:none}
+.passi.linea{grid-template-columns:minmax(0,1fr);padding-top:0;padding-left:1.75rem;padding-bottom:1.25rem}
+.passi.linea::before{left:5px;right:auto;top:0;bottom:8px;width:1px;height:auto}
+.passi.linea::after{right:auto;left:1px;top:auto;bottom:0;border-left:4.5px solid transparent;border-right:4.5px solid transparent;border-top:9px solid var(--inchiostro);border-bottom:0}
+.passi.linea div::before{left:-1.75rem;top:.45rem}
+}

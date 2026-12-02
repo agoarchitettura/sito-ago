@@ -17,7 +17,8 @@ const s = leggi('studio'); const sito = leggi('sito');
     <div class="sezione">
       <p class="etichetta">Come lavoriamo</p>
       <p class="corpo" style="margin-bottom:2rem">{s.metodo_introduzione}</p>
-      <div class="passi">{s.metodo.map((m: any) => <div><h3>{m.titolo}</h3><p>{m.testo}</p></div>)}</div>
+      {s.metodo_percorso && <p class="percorso" aria-hidden="true"><span>{s.metodo_percorso[0]}</span><span class="fine">{s.metodo_percorso[1]}</span></p>}
+      <div class={s.metodo_percorso ? "passi linea" : "passi"}>{s.metodo.map((m: any) => <div><h3>{m.titolo}</h3><p>{m.testo}</p></div>)}</div>
     </div>
     <div class="sezione">
       <p class="etichetta">Cultura del progetto</p>
