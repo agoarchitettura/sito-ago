@@ -1,0 +1,43 @@
+---
+/**
+ * Radar delle competenze di un socio (SVG statico, generato alla build).
+ * assi: [{ breve, nome }] da studio.yaml → competenze_assi ("|" nel nome breve = a capo)
+ * valori: numeri 0–100 nello stesso ordine degli assi
+ */
+interface Asse { breve: string; nome: string }
+interface Props { assi: Asse[]; valori: number[]; nome: string }
+const { assi, valori, nome } = Astro.props;
+
+const W = 300, H = 236, cx = W / 2, cy = 118, R = 70, fs = 13;
+const n = assi.length;
+const pt = (r: number, i: number) => {
+  const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+  return [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+};
+const f = (x: number) => x.toFixed(1);
+const anelli = [20, 40, 60, 80, 100].map((k) => assi.map((_, i) => pt((R * k) / 100, i).map(f).join(',')).join(' '));
+const raggi = assi.map((_, i) => pt(R, i).map(f));
+const forma = valori.map((v, i) => pt((R * v) / 100, i));
+const etichette = assi.map((a, i) => {
+  const [x, y] = pt(R + 10, i);
+  const dx = x - cx;
+  const anchor = Math.abs(dx) < 4 ? 'middle' : dx > 0 ? 'start' : 'end';
+  const righe = a.breve.split('|');
+  const tot = righe.length + 1; // righe del nome + riga del valore
+  const y0 = Math.abs(dx) < 4 ? (y < cy ? y - (tot - 1) * fs * 1.15 : y + fs * 0.8) : y - ((tot - 1) * fs * 1.15) / 2 + fs * 0.35;
+  return { x: f(x), y0, anchor, righe, valore: valori[i] };
+});
+const descr = `Competenze di ${nome}: ` + assi.map((a, i) => `${a.nome} ${valori[i]}`).join(', ');
+---
+<svg class="radar" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={descr}>
+  {anelli.map((p, k) => <polygon points={p} class={k === 4 ? 'r-bordo' : 'r-anello'} />)}
+  {raggi.map(([x, y]) => <line x1={cx} y1={cy} x2={x} y2={y} class="r-anello" />)}
+  <polygon points={forma.map((p) => p.map(f).join(',')).join(' ')} class="r-forma" />
+  {forma.map(([x, y]) => <circle cx={f(x)} cy={f(y)} r="2.8" class="r-punto" />)}
+  {etichette.map((e) => (
+    <text x={e.x} y={f(e.y0)} text-anchor={e.anchor} font-size={fs}>
+      {e.righe.map((r, j) => <tspan x={e.x} dy={j === 0 ? 0 : f(fs * 1.15)}>{r}</tspan>)}
+      <tspan x={e.x} dy={f(fs * 1.15)} class="r-valore">{e.valore}</tspan>
+    </text>
+  ))}
+</svg>
