@@ -68,6 +68,14 @@ collections:
             hint: "Per citare un altro progetto con il link: [Casa San Giuseppe](casa-san-giuseppe), cioè il nome e poi l'ultima parte dell'indirizzo della sua pagina."
             widget: list
             field: {name: paragrafo, label: Paragrafo, widget: text}
+          - name: accanto
+            label: Foto accanto al testo (una, oppure una piccola galleria)
+            widget: list
+            required: false
+            summary: '{{fields.didascalia}}'
+            fields:
+              - {name: img, label: Immagine, widget: image}
+              - {name: didascalia, label: Didascalia, widget: string}
           - name: figure
             label: Foto in serie (con didascalia)
             widget: list
@@ -92,6 +100,7 @@ collections:
             fields:
               - {name: img, label: Immagine, widget: image}
               - {name: didascalia, label: Didascalia, widget: string}
+              - {name: intera, label: Mostra intera (planimetrie e disegni), widget: boolean, required: false}
           - name: tabella
             label: Tabella (voce / descrizione)
             widget: list

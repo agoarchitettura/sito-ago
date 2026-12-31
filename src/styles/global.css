@@ -316,3 +316,14 @@ main{display:block}
 /* Servizi: logo in un'area (fondo bianco fuso con la pagina) */
 .logo-area{display:block;width:9rem;height:auto;margin-top:1.25rem;mix-blend-mode:multiply}
 main:has(.cultura)+footer.piede{margin-top:0;border-top:0}
+
+/* Schede: foto accanto al testo e immagini intere a larghezza piena */
+.accanto{display:grid;gap:1rem;margin-top:1.5rem;align-items:start}
+.accanto.piu{grid-template-columns:repeat(2,minmax(0,1fr))}
+.accanto figure{margin:0}
+.accanto img{display:block;width:100%;height:auto;cursor:zoom-in;border:1px solid var(--linea)}
+.accanto.piu img{aspect-ratio:4/5;object-fit:cover;background:#fff}
+.accanto figcaption{font-family:var(--mono);font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--grafite);margin-top:.5rem}
+.fb.intera img{height:auto}
+.fb+.fb{margin-top:1rem}
+@media(max-width:47.99rem){.fb.intera figcaption{position:static;max-width:none;padding:.5rem 1rem 0;background:none}}

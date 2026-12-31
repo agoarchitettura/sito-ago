@@ -16,7 +16,8 @@ const progetti = defineCollection({
   loader: glob({ pattern: '*/index.md', base: './src/content/progetti' }),
   schema: ({ image }) => {
     const img = () => z.preprocess(rel, image());
-    const foto = z.object({ img: img(), didascalia: z.string() });
+    // intera: l'immagine a larghezza piena non viene ritagliata (planimetrie e disegni)
+    const foto = z.object({ img: img(), didascalia: z.string(), intera: z.boolean().optional() });
     return z.object({
       titolo: z.string(),
       sottotitolo: z.string(),
@@ -36,6 +37,8 @@ const progetti = defineCollection({
       sezioni: z.array(z.object({
         titolo: z.string(),
         testo: z.array(z.string()),
+        // accanto al testo, nella colonna del titolo: una foto, oppure una piccola galleria
+        accanto: z.array(foto).default([]),
         schizzi: z.array(foto).default([]),
         figure: z.array(foto).default([]),
         tuttoschermo: z.array(foto).default([]),
