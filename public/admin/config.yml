@@ -8,7 +8,8 @@ backend:
 locale: it
 site_url: https://www.ago.archi
 display_url: https://www.ago.archi
-logo_url: https://www.ago.archi/favicon.svg
+# Con il passaggio al dominio definitivo: https://www.ago.archi/favicon.svg
+logo_url: https://www.ago.archi/sito-ago/favicon.svg
 
 # Immagini non legate a una scheda (non usate: ogni scheda ha la sua cartella img/)
 media_folder: public/media
@@ -190,8 +191,44 @@ collections:
               - {name: nome, label: Nome, widget: string}
               - {name: foto, label: Ritratto (verticale 4:5), widget: image, required: false, media_folder: /public/img-soci, public_folder: /img-soci}
               - {name: testo, label: Testo, widget: text}
+              - name: competenze
+                label: Competenze (grafico, da 0 a 100)
+                hint: "Otto valori, nell'ordine: progettazione architettonica, interni, restauro, paesaggio, urbanistica, direzione lavori, sicurezza, energia. Non aggiungere né togliere valori."
+                widget: list
+                required: false
+                min: 8
+                max: 8
+                allow_add: false
+                allow_remove: false
+                allow_reorder: false
+                field: {name: valore, label: Valore, widget: number, value_type: int, min: 0, max: 100}
+          - name: competenze_assi
+            label: Assi del grafico delle competenze
+            hint: "Gli otto assi, nello stesso ordine dei valori dei soci. Non aggiungere, togliere o spostare."
+            widget: list
+            required: false
+            min: 8
+            max: 8
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            summary: '{{fields.nome}}'
+            fields:
+              - {name: breve, label: Nome breve (sul grafico), widget: string, hint: "La barra | manda a capo."}
+              - {name: nome, label: Nome intero (nella nota), widget: string}
+          - {name: competenze_nota, label: Nota sotto i grafici, widget: string, required: false, hint: "Il sito aggiunge da solo l'elenco degli assi."}
           - {name: nota_soci, label: Nota sotto i soci, widget: text}
           - {name: metodo_introduzione, label: Introduzione al metodo, widget: text}
+          - name: metodo_percorso
+            label: Percorso (inizio e fine della linea)
+            widget: list
+            required: false
+            min: 2
+            max: 2
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            field: {name: tappa, label: Tappa, widget: string}
           - name: metodo
             label: Metodo
             widget: list
