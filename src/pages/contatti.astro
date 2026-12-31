@@ -5,7 +5,7 @@ import { leggi } from '../lib/dati';
 const c = leggi('contatti'); const s = leggi('sito');
 const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
 ---
-<Base titolo="Contatti" descrizione="Contatti di Ago Architettura: via Roma 211, Macerata. Telefono, email, PEC e modulo di richiesta.">
+<Base titolo="Contatti" descrizione="Contatti di Ago Architettura: via Roma 211, Macerata. Telefono, email e PEC.">
   <div class="wrap">
     <div class="titolo-pagina"><p class="etichetta">Contatti</p><h1>{c.titolo}</h1><p class="corpo largo">{c.introduzione}</p></div>
     <div class="due sezione" style="border-top:0;padding-top:1rem">
@@ -14,7 +14,7 @@ const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
         <div><dt>Telefono</dt><dd><a href={`tel:${s.telefono_internazionale.replace(/\s/g, '')}`}>{s.telefono}</a></dd></div>
         <div><dt>Email</dt><dd><a href={`mailto:${s.email}`}>{s.email}</a></dd></div>
         <div><dt>PEC</dt><dd><a href={`mailto:${s.pec}`}>{s.pec}</a></dd></div>
-        <div><dt>Mappa</dt><dd><a href="https://www.openstreetmap.org/search?query=via%20Roma%20211%20Macerata" rel="noopener">Apri su OpenStreetMap</a></dd></div>
+        <div><dt>Mappa</dt><dd><a href="https://www.openstreetmap.org/?mlat=43.29330&mlon=13.43703#map=18/43.29330/13.43703" target="_blank" rel="noopener">Apri su OpenStreetMap</a></dd></div>
       </dl>
       {endpoint ? (
         <form id="modulo" data-endpoint={endpoint} novalidate>
@@ -28,9 +28,7 @@ const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
           <div><button class="btn sul-chiaro pieno" type="submit">Invia</button></div>
           <div class="esito" id="esito" hidden></div>
         </form>
-      ) : (
-        <div class="esito">Il modulo di richiesta sarà attivo a breve. Nel frattempo scriveteci a <a href={`mailto:${s.email}`}>{s.email}</a> o chiamateci allo {s.telefono}.</div>
-      )}
+      ) : null}
     </div>
     <div class="sezione" id="lavora-con-noi">
       <p class="etichetta">Lavora con noi</p>
