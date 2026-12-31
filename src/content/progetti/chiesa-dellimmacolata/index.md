@@ -71,14 +71,15 @@ sezioni:
   - img: ./img/d-modanature.jpg
     didascalia: 'Le modanature rilevate in sezione, con le misure dei profili: cassettone, cornici e mensola'
 - titolo: Sostenere senza toccare
+  accanto:
+  - img: ./img/d-navata-laterale.jpg
+    didascalia: Lo stesso principio sotto la falda di una navata laterale
   testo:
   - 'Il progetto segue i criteri del restauro critico: distinguibilità, reversibilità, compatibilità, minimo intervento. Le travi del soffitto sono sottodimensionate e deformate, ma sostituirle o rinforzarle, con il peso di stucco che portano, avrebbe voluto dire scuotere la decorazione. Si è scelto di lasciarle dove sono e di sostenere il soffitto dall''alto.'
   - 'Le capriate e gli arcarecci della navata centrale sono consolidati con profili d''acciaio affiancati al legno, in modo da poter portare, se serve, l''intero peso del soffitto. Da lì scendono i pendini: 80 sulla navata centrale, uno a ogni incrocio delle coste, e 20 per ciascuna navata laterale. Sono trefoli d''acciaio che finiscono all''intradosso in una piastra quadrata d''acciaio inox di dieci centimetri di lato, nascosta sotto i fiori pendenti. Per posarla bisogna smontare i fiori, che vengono poi rimontati su un perno inox saldato alla piastra; il tratto di gesso che coprivano è ricostruito. Gli ancoraggi esistenti, chiodi e fili di ferro ossidati, sono verificati uno per uno e, dove serve, sostituiti da perni, trefoli o cavi in kevlar, in posizioni che non si vedono. Ogni nuovo ancoraggio è mappato.'
   tuttoschermo:
   - img: ./img/d-capriata.jpg
     didascalia: 'La capriata della navata centrale: profili d''acciaio affiancati al legno e, in rosso, le funi che reggono il soffitto'
-  - img: ./img/d-navata-laterale.jpg
-    didascalia: Lo stesso principio sotto la falda di una navata laterale
   extra: immacolata-sospensione
 - titolo: Restaurare le superfici
   testo:

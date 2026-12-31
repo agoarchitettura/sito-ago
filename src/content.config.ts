@@ -41,7 +41,7 @@ const progetti = defineCollection({
         accanto: z.array(foto).default([]),
         schizzi: z.array(foto).default([]),
         figure: z.array(foto).default([]),
-        tuttoschermo: z.array(foto).default([]),
+        tuttoschermo: z.array(foto).max(1, 'una sola immagine a larghezza piena per sezione: la seconda va in «accanto» o in un\'altra sezione').default([]),
         tabella: z.array(voce).optional(),
         nota_tabella: z.string().optional(),
         inglese: z.array(z.string()).optional(),

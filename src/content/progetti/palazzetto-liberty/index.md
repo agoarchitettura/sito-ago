@@ -63,6 +63,9 @@ sezioni:
   - img: ./img/d-scala.jpg
     didascalia: 'La scala metallica verso il piano quarto: sezione e particolari'
 - titolo: Una copertura nuova, la ventaglia al suo posto
+  accanto:
+  - img: ./img/d-gronda-b.jpg
+    didascalia: Il particolare della gronda da un altro punto di vista
   testo:
   - 'La copertura è sostituita: nuova orditura principale in legno lamellare, elementi secondari e controventi in acciaio all''estradosso, tavolato in abete, guaina impermeabilizzante, coibentazione e i coppi di riuso ricollocati. Serve a renderla adeguata alle azioni sismiche e, insieme, alle prestazioni energetiche richieste.'
   - La ventaglia di rame e il tavolato con i rosoni, che per il progetto sono tra gli elementi più qualificanti del palazzetto, sono smontati e rimontati. Gronde, pluviali e discendenti, in buono stato, sono rimontati nella stessa posizione; solo il discendente del fronte sud si sposta a monte, sul confine con l'edificio adiacente.
@@ -76,9 +79,7 @@ sezioni:
   schizzi: []
   tuttoschermo:
   - img: ./img/d-gronda-a.jpg
-    didascalia: La gronda, modello tridimensionale del particolare (1)
-  - img: ./img/d-gronda-b.jpg
-    didascalia: La gronda, modello tridimensionale del particolare (2)
+    didascalia: La gronda, modello tridimensionale del particolare
 - titolo: Il colore ritrovato
   testo:
   - 'Sulle facciate verso la piazza gli elementi decorativi sono quelli che più qualificano il palazzetto, e la loro lettura ha guidato il progetto. La tinta rosa uniforme che le copriva non era quella originaria. Una fotografia degli anni Trenta, i giunti stilati ancora leggibili sull''intonaco e edifici coevi della città mostrano che l''edificio nasceva con una finta cortina laterizia: un intonaco stilato, dipinto a velature su ogni singolo mattone, dal giallo al rosso, con cornici e partiture di un colore chiaro e gli infissi a contrasto.'

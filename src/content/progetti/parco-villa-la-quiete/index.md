@@ -115,11 +115,12 @@ sezioni:
   - img: ./img/q-gazebo-interno.jpg
     didascalia: La volta del gazebo vista dall'interno
 - titolo: La luce
+  accanto:
+  - img: ./img/q-luce-orto-villa.jpg
+    didascalia: L'orto pomario, il muro di sostruzione e la villa di notte
   testo:
   - 'Di notte l''illuminazione fa leggere la geometria del parco con apparecchi discreti, in tre scenari: base, evento e sicurezza. Il gazebo e la serra diventano «edifici lanterna», illuminati dall''interno.'
   tuttoschermo:
-  - img: ./img/q-luce-orto-villa.jpg
-    didascalia: L'orto pomario, il muro di sostruzione e la villa di notte
   - img: ./img/q-luce-planimetria.jpg
     didascalia: 'La planimetria dell''illuminazione: i coni di luce e le aree illuminate'
     intera: true

@@ -93,8 +93,9 @@ collections:
               - {name: img, label: Immagine, widget: image}
               - {name: didascalia, label: Didascalia, widget: string}
           - name: tuttoschermo
-            label: Immagini a larghezza piena
+            label: Immagine a larghezza piena (una sola per sezione)
             widget: list
+            max: 1
             required: false
             summary: '{{fields.didascalia}}'
             fields:

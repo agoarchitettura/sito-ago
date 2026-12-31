@@ -37,6 +37,9 @@ sezioni:
 - titolo: Il luogo
   testo:
   - In zona agricola di interesse paesistico, accanto a una casa colonica censita dal Comune tra i beni architettonici extraurbani, restano di un antico fienile solo alcuni pali in cemento vibrato. Il progetto parte da qui, dall'idea di trasformare l'annesso in una piccola struttura agrituristica senza perdere il carattere rurale del luogo. La casa colonica non è oggetto dello studio.
+  tuttoschermo:
+  - img: ./img/f3-vista-complessiva.png
+    didascalia: Il nuovo edificio, la piscina e la casa colonica nel paesaggio
 - titolo: Tre capanne in fila
   testo:
   - Al posto del fienile sorge un unico edificio di circa 90 m², formato da tre piccoli volumi a capanna accostati. Ogni volume ha il suo modulo di cinque metri e la sua falda, e i volumi scendono lungo il declivio, così la linea di gronda segue il terreno. Come in una fattoria cresciuta per aggiunte, l'insieme resta irregolare senza apparire disegnato a tavolino.
@@ -51,8 +54,6 @@ sezioni:
   tuttoschermo:
   - img: ./img/f3-frontale-01.jpg
     didascalia: Le tre capanne dalla piscina
-  - img: ./img/f3-vista-complessiva.png
-    didascalia: Il nuovo edificio, la piscina e la casa colonica nel paesaggio
 cronologia: []
 disegni: []
 galleria: []
