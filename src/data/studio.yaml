@@ -59,7 +59,7 @@ competenze_assi:
   - { breve: "Direzione|lavori", nome: "direzione lavori" }
   - { breve: "Sicurezza", nome: "coordinamento della sicurezza" }
   - { breve: "Sostenibilità", nome: "sostenibilità ambientale ed energetica" }
-metodo_introduzione: Teniamo al servizio del committente. Ogni incarico rispetta tempi e costi concordati, e comincia ascoltando.
+metodo_introduzione: "Siamo al servizio del committente. Ogni incarico comincia dall'ascolto ed è organizzato per rispettare i tempi e i costi concordati."
 metodo_percorso: ["Primo studio", "Fine del cantiere"]
 metodo:
   - titolo: Ascoltiamo
