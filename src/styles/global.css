@@ -329,6 +329,7 @@ main:has(.cultura)+footer.piede{margin-top:0;border-top:0}
 .fb.intera img{height:auto}
 .fb+.fb{margin-top:1rem}
 .fb.intera figcaption{position:static;max-width:none;padding:.6rem 1rem .6rem;background:none}
+.fb.intera+.sez{margin-top:1.5rem}
 /* foto accanto al testo: il titolo sta sopra, il testo parte dal bordo superiore della foto */
 .sez.con-foto{row-gap:1.5rem}.sez.con-foto .accanto{margin-top:0}
 @media(min-width:56rem){.sez.con-foto .tit{grid-column:1/-1}.sez.con-foto .testo{margin-top:-.4em}}

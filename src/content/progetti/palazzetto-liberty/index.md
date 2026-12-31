@@ -46,22 +46,12 @@ sezioni:
   extra: mazzini-fasi
 - titolo: Il colore ritrovato
   testo:
-  - 'La tinta rosa uniforme che copriva le facciate non era quella originaria. Una fotografia d''epoca, i giunti ancora leggibili sull''intonaco e gli edifici coevi della città raccontano una finta cortina laterizia: un intonaco stilato, dipinto a velature su ogni singolo mattone, dal giallo al rosso, con cornici chiare e infissi a contrasto.'
+  - 'La tinta rosa uniforme che copriva le facciate non era quella originaria. Una fotografia d''epoca, i giunti ancora leggibili sull''intonaco e gli edifici coevi della città raccontano una finta cortina laterizia, dal giallo al rosso, con cornici chiare e infissi a contrasto.'
   - Il progetto ripristina quella finitura, ripara cornici e bugnato, consolida i medaglioni e restituisce, tono su tono, la profondità dei piani. Gli infissi sono grigio tortora, in accordo con le bugne.
   tuttoschermo:
   - img: ./img/q-tre-stagioni.jpg
     didascalia: 'Tre stagioni della facciata: la cortina originaria, la tinta rosa prima dei lavori, la cortina ripristinata'
     intera: true
-  tabella:
-  - voce: Il fondo
-    valore: L'intonaco è preparato e bagnato abbondantemente, la sera prima e di nuovo al mattino
-  - voce: Le tinte
-    valore: Tre strati molto diluiti, a spruzzo, con una bagnatura fra uno e l'altro
-  - voce: La velatura
-    valore: Uno strato di pittura a base di latte di calce
-  - voce: I giunti
-    valore: Risegnati con il chiodo, dove serve
-  nota_tabella: 'Come si dipinge una cortina: i passaggi principali. I toni sono stati definiti in cantiere.'
 - titolo: Riparare con i materiali dell'edificio
   testo:
   - 'Dopo il sisma del 2016 l''edificio, in muratura portante con solai e tetto di legno, era inagibile. L''intervento è un miglioramento sismico guidato da un principio: avvicinarsi di continuo alla realtà materica dell''edificio, e verificare ogni scelta sul manufatto.'
