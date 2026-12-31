@@ -11,7 +11,7 @@ import Footer from '../components/Footer.astro';
 import { leggi } from '../lib/dati';
 const { titolo, descrizione, immagine, home = false, senzaMotto = false } = Astro.props;
 const s = leggi('sito');
-const url = new URL(Astro.url.pathname, Astro.site);
+const url = new URL(Astro.url.pathname.replace(/\.html\/$/, '.html'), Astro.site);
 const t = home ? `${s.nome} — ${s.motto}` : `${titolo} — ${s.nome}`;
 const d = descrizione ?? 'Società di progettazione di architetti a Macerata: progetto, restauro e direzione lavori per enti pubblici e committenti privati.';
 const og = immagine ? new URL(immagine, Astro.site).href : new URL('/anteprima.jpg', Astro.site).href;

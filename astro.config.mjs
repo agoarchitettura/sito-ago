@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: process.env.SITE_URL || 'https://www.ago.archi',
   base: process.env.SITE_BASE || '/',
-  integrations: [sitemap()],
+  integrations: [sitemap({ serialize: (v) => ({ ...v, url: v.url.replace(/\.html\/$/, '.html') }) })],
   build: { format: 'directory' },
   compressHTML: true,
   image: { service: { entrypoint: 'astro/assets/services/sharp' } },
