@@ -161,6 +161,7 @@ footer.piede .motto{font-family:var(--titoli);font-size:1.1rem;color:var(--inchi
 .fb img{display:block;width:100%;height:clamp(18rem,68vh,44rem);object-fit:cover;cursor:zoom-in}
 .fb figcaption{position:absolute;left:1rem;bottom:1rem;background:var(--carta);color:var(--inchiostro);font-family:var(--mono);font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;padding:.4rem .6rem;max-width:calc(100% - 2rem)}
 .disegni{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:1.5rem 1rem}
+@media(min-width:56rem){.disegni:has(> figure:nth-child(4):last-child){grid-template-columns:1fr 1fr}}
 .disegni figure{margin:0}
 .disegni img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--linea);cursor:zoom-in}
 .disegni figcaption{font-family:var(--mono);font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--grafite);margin-top:.5rem}
@@ -191,6 +192,7 @@ details.en p{max-width:44rem;color:var(--grafite)}
 .grafico .leg li{margin:.35rem 0}
 .grafico figcaption{font-size:.8125rem;color:var(--grafite);margin-top:.75rem}
 .cron{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem 1.25rem}
+.cron:has(> li:nth-child(6):last-child){grid-template-columns:repeat(auto-fit,minmax(max(15rem,30%),1fr))}
 .cron li{border-top:2px solid var(--ottone);padding-top:.75rem}
 .cron .data{display:block;font-family:var(--mono);font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grafite);margin-bottom:.6rem}
 .cron img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:.7rem;cursor:zoom-in;border:1px solid var(--linea)}

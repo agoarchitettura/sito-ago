@@ -57,9 +57,18 @@ sezioni:
   tuttoschermo:
   - img: ./img/est100.jpg
     didascalia: Facciata in klinker e logge
+  accanto:
+  - img: ./img/est105.jpg
+    didascalia: Un'apertura nel rivestimento in klinker
 - titolo: Dalla ricerca alla casa
   testo:
   - L'edificio traduce così, in scala abitativa, i principi della ricerca di Oteiza, dimostrando come l'architettura possa farsi opera con pochi ma riconoscibili gesti. Il risultato coniuga le istanze funzionali della residenza contemporanea con quelle di una possibile e rinnovata esperienza estetica. Le luci radenti del mattino e della sera esaltano le pieghe e i tagli della caja, proiettando ombre che si spostano, facendo avanzare o arretrare i piani, animando una composizione che nell'arco della giornata non smette di trasformarsi.
+  accanto:
+  - img: ./img/int02.jpg
+    didascalia: Loggia con frangisole scorrevoli
+  tuttoschermo:
+  - img: ./img/hero-est001.jpg
+    didascalia: Il fronte tra gli alberi
 - titolo: La ricostruzione
   testo:
   - Questa ricerca formale si innesta sulla necessità concreta della ricostruzione post-sisma di un immobile del 1971 sito a Macerata, in via Bartolini 72. L’intervento di demolizione e ricostruzione è stato dettato da un importante danneggiamento e da gravi carenze strutturali del calcestruzzo originale, che rendevano diseconomico il semplice miglioramento sismico rispetto agli standard di sicurezza delle NTC 2018.
@@ -71,6 +80,9 @@ sezioni:
   testo:
   - 'L''anima tecnologica della nuova caja risiede in una struttura mista acciaio-calcestruzzo isolata alla base. Le fondazioni profonde su pali trivellati ospitano isolatori sismici a scorrimento a doppia superficie curva, capaci di minimizzare il danneggiamento all''organismo edilizio in occasione di futuri eventi sismici. Il rigore del volume monolitico è preservato da un involucro altamente performante: alle murature massive in laterizio porizzato si associa una finitura esterna in klinker estruso, scelta per la sua elevata durabilità e per la capacità di mantenere inalterata l''immagine architettonica nel tempo.'
   extra: struttura
+  accanto:
+  - img: ./img/est106.jpg
+    didascalia: I tagli verticali del rivestimento
 - titolo: Energia e sostenibilità
   testo:
   - L’edificio si qualifica come nZEB (Nearly Zero Energy Building). Il sistema impiantistico centralizzato "no-gas" si avvale di pompe di calore aria-acqua per il riscaldamento a pannelli radianti e la produzione di acqua calda sanitaria. La sostenibilità è integrata dal recupero delle acque meteoriche per usi domestici tramite una cisterna di oltre 15 mc e da un impianto fotovoltaico da 19 kWp in copertura.
@@ -81,6 +93,12 @@ sezioni:
 - titolo: L'assetto urbanistico
   testo:
   - L'assetto urbanistico ricompone i circa 6.000 mc di progetto in un trapezio rettangolo che ospita 15 unità immobiliari su cinque livelli fuori terra. In questo modo, la logica scultorea della caja si fonde con gli standard tecnologici contemporanei, restituendo alla città un edificio efficiente e pensato per durare.
+  accanto:
+  - img: ./img/int01b.jpg
+    didascalia: Soggiorno di un appartamento
+  tuttoschermo:
+  - img: ./img/est004b.jpg
+    didascalia: L'edificio nel contesto
 cronologia:
 - data: Maggio 2022
   titolo: Scavo e fondazioni
@@ -106,35 +124,13 @@ cronologia:
   testo: La pompa di calore aria-acqua sulla copertura.
   img: ./img/cantiere-20260120-pompa.jpg
 disegni:
-- img: ./img/disegno-pianta-terra.jpg
+- img: ./img/disegno-pianta-terra-r.jpg
   didascalia: Pianta del piano terra
-- img: ./img/disegno-prospetto-sud.jpg
+- img: ./img/disegno-prospetto-sud-r.jpg
   didascalia: Prospetto sud
-- img: ./img/disegno-prospetto-ovest.jpg
+- img: ./img/disegno-prospetto-ovest-r.jpg
   didascalia: Prospetto ovest
-- img: ./img/disegno-sezione.jpg
+- img: ./img/disegno-sezione-r.jpg
   didascalia: Sezione
-- img: ./img/disegno-copertura.jpg
-  didascalia: Pianta della copertura
-galleria:
-- img: ./img/est002.jpg
-  didascalia: Vista dall'alto, con la copertura e l'impianto fotovoltaico
-- img: ./img/est006.jpg
-  didascalia: La copertura e le logge
-- img: ./img/est104.jpg
-  didascalia: Il fronte tra gli alberi
-- img: ./img/est105.jpg
-  didascalia: Un'apertura nel rivestimento in klinker
-- img: ./img/est106.jpg
-  didascalia: I tagli verticali del rivestimento
-- img: ./img/est03.jpg
-  didascalia: Il fronte d'ingresso dall'alto
-- img: ./img/est90.jpg
-  didascalia: L'edificio dalla strada
-- img: ./img/int01b.jpg
-  didascalia: Soggiorno di un appartamento
-- img: ./img/int02.jpg
-  didascalia: Loggia con frangisole scorrevoli
-- img: ./img/est004b.jpg
-  didascalia: L'edificio nel contesto
+galleria: []
 ---
