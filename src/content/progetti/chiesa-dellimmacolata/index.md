@@ -48,8 +48,8 @@ sezioni:
   - La chiesa sorge su corso Cavour, su progetto dell'architetto fermano Giuseppe Rossi. La prima pietra è del 20 agosto 1893; l'inaugurazione, dello stesso giorno del 1905. Le decorazioni di soffitto, cornicioni, archi e capitelli sono di Lorenzo Natali, su disegni e modelli del Rossi. La facciata arriva nel 1917, con i mosaici di Angelo Gianese e le statue di Giulio Tadolini.
   - 'L''impianto è a tre navate, con abside e cappelle laterali: 30 metri per 22. Otto colonne monolitiche di marmo rosso Verona reggono le arcate, e all''interno ogni superficie è decorata in marmi, stucchi e pitture.'
   accanto:
-  - img: ./img/d-sezione-r.jpg
-    didascalia: 'Sezione trasversale: la navata centrale e le due laterali'
+  - img: ./img/d-dettaglio-cassettonato.jpg
+    didascalia: 'Il soffitto della navata centrale in sezione: cassettone, cornici e fregio con le mensole, dal rilievo in scala 1:5'
     intera: true
   tuttoschermo:
   - img: ./img/i-aula.jpg
