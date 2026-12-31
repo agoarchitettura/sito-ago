@@ -5,7 +5,7 @@ soci:
     foto: /img-soci/emanuele-zippilli.jpg
     ruolo: "Architetto. Amministratore unico."
     settori: "Nuova edificazione, restauro e consolidamento di edifici storici e monumentali, ricostruzione post-sisma, arredo urbano e spazi pubblici."
-    attivita: "Gestione dello studio, dei progetti e dei processi BIM; sviluppo di strumenti gestionali e di intelligenza artificiale."
+    attivita: "Gestione dello studio, dei progetti e dei processi BIM; sviluppo di Ago Fruits e di strumenti di intelligenza artificiale."
     qualifiche: ""
     competenze: [90, 50, 90, 80, 70, 90, 30, 50]
   - nome: Gabriele Cardarelli
@@ -68,4 +68,6 @@ metodo:
     testo: "Per ogni incarico si forma un gruppo con collaboratori affidabili, che segue tutto il percorso: dal rilievo al collaudo."
   - titolo: Pianifichiamo e documentiamo
     testo: Teniamo i rapporti con tutti i soggetti coinvolti, archiviamo la documentazione e rispettiamo le scadenze. Su piattaforme condivise committenti, progettisti e imprese trovano documenti, comunicazioni e foto dell'avanzamento dei lavori.
-cultura: "Per noi il progetto è ricerca, studio e pensiero, oltre alla pratica quotidiana di cantiere."
+cultura: |-
+  Per noi il progetto è ricerca, studio e pensiero.
+  E pratica quotidiana di cantiere.

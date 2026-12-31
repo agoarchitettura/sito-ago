@@ -5,7 +5,7 @@ import { leggi } from '../lib/dati';
 import RadarCompetenze from '../components/RadarCompetenze.astro';
 const s = leggi('studio'); const sito = leggi('sito');
 ---
-<Base titolo="Studio" descrizione="Ago Architettura: sette architetti a Macerata, insieme dal 2002. Le persone, il metodo di lavoro.">
+<Base senzaMotto titolo="Studio" descrizione="Ago Architettura: sette architetti a Macerata, insieme dal 2002. Le persone, il metodo di lavoro.">
   <div class="wrap">
     <div class="titolo-pagina"><p class="etichetta">Studio</p><h1>{s.titolo}</h1><p class="corpo largo">{s.introduzione}</p></div>
     <div class="sezione" style="border-top:0;padding-top:1rem">
@@ -18,10 +18,10 @@ const s = leggi('studio'); const sito = leggi('sito');
       {s.metodo_percorso && <p class="percorso" aria-hidden="true"><span>{s.metodo_percorso[0]}</span><span class="fine">{s.metodo_percorso[1]}</span></p>}
       <div class={s.metodo_percorso ? "passi linea" : "passi"}>{s.metodo.map((m: any) => <div><h3>{m.titolo}</h3><p>{m.testo}</p></div>)}</div>
     </div>
-    <div class="sezione">
-      <p class="etichetta">Cultura del progetto</p>
-      <p class="corpo">{s.cultura}</p>
-      {sito.diario_url && <p style="margin-top:1rem"><a class="btn sul-chiaro" href={sito.diario_url} rel="noopener">Leggi il diario →</a></p>}
-    </div>
   </div>
+  <section class="cultura" aria-label="Cultura del progetto"><div class="wrap">
+    <p class="frase">{s.cultura}</p>
+    <p class="firma" lang="la">{sito.motto}</p>
+    {sito.diario_url && <p style="margin-top:2rem"><a class="btn" href={sito.diario_url} rel="noopener">Leggi il diario →</a></p>}
+  </div></section>
 </Base>

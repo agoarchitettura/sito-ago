@@ -38,3 +38,12 @@ aree:
     elenco:
       - "Pubbliche amministrazioni: tutela dei beni culturali, ricerca di finanziamenti e partecipazione a bandi per programmi complessi, impiantistica sportiva anche per il CONI"
       - "Imprese edili: consulenza tecnica e contabile"
+  - etichetta: Strumenti e metodo
+    titolo: Ago Fruits, intelligenza artificiale e qualità
+    logo: /img-servizi/ago-fruits.webp
+    logo_alt: Logo di Ago Fruits
+    testo:
+      - "Gestiamo gli incarichi con Ago Fruits, il software di gestione e pianificazione delle commesse sviluppato dallo studio e integrato con gli strumenti di intelligenza artificiale che usiamo."
+      - "Per l'intelligenza artificiale usiamo Claude Code di Anthropic, con un piano Team riservato allo studio, nel rispetto della normativa europea sulla protezione dei dati (GDPR). I documenti e gli elaborati prodotti con l'IA non entrano mai direttamente nelle cartelle di lavoro ufficiali, gestite solo dai soci: restano in un ambiente interno separato (staging) e si usano soltanto dopo la revisione e l'approvazione di un socio."
+      - "Tutta la produzione segue uno standard interno impostato secondo la norma ISO 9001: modelli unici per ogni tipo di documento, nomi e revisioni codificati, controlli prima della consegna e archiviazione ordinata per commessa. Ogni documento è così riconoscibile, aggiornato e rintracciabile."
+    elenco: []

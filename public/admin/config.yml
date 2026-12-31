@@ -167,6 +167,8 @@ collections:
             fields:
               - {name: etichetta, label: Etichetta sopra il titolo, widget: string, required: false}
               - {name: titolo, label: Titolo, widget: string}
+              - {name: logo, label: Logo (facoltativo), widget: image, required: false, media_folder: /public/img-servizi, public_folder: /img-servizi}
+              - {name: logo_alt, label: Descrizione del logo, widget: string, required: false}
               - name: testo
                 label: Paragrafi
                 widget: list
@@ -237,7 +239,7 @@ collections:
             fields:
               - {name: titolo, label: Titolo, widget: string}
               - {name: testo, label: Testo, widget: text}
-          - {name: cultura, label: Cultura e ricerca, widget: text}
+          - {name: cultura, label: Frase nella fascia di chiusura, widget: text, hint: "Ogni a capo va a capo anche sul sito. Il motto sotto è quello dei Dati dello studio."}
       - name: contatti
         label: Contatti
         file: src/data/contatti.yaml
