@@ -1,5 +1,6 @@
 ---
 import { u } from '../../lib/url';
+import { conLink } from '../../lib/testo';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Foto from '../../components/Foto.astro';
@@ -8,10 +9,10 @@ export async function getStaticPaths() {
   const tutti = (await getCollection('progetti')).sort((a, b) => b.data.ordine - a.data.ordine);
   return tutti.map((p, i) => ({
     params: { slug: p.id },
-    props: { p, prec: tutti[(i + tutti.length - 1) % tutti.length], succ: tutti[(i + 1) % tutti.length] },
+    props: { p, slug: tutti.map((x) => x.id), prec: tutti[(i + tutti.length - 1) % tutti.length], succ: tutti[(i + 1) % tutti.length] },
   }));
 }
-const { p, prec, succ } = Astro.props;
+const { p, prec, succ, slug } = Astro.props;
 const d = p.data;
 // grafici in src/components/grafico-<nome>.html, richiamati da «extra: <nome>» nella scheda
 const grafici: Record<string, string> = Object.fromEntries(
@@ -32,7 +33,7 @@ const grafici: Record<string, string> = Object.fromEntries(
         <div class="sez">
           <div><p class="etichetta">{k === 0 ? 'Il progetto' : ''}</p><h2>{s.titolo}</h2></div>
           <div class="testo">
-            {s.testo.map((t) => <p>{t}</p>)}
+            {s.testo.map((t) => <p set:html={conLink(t, slug)} />)}
             {s.schizzi.length > 0 && <div class={`schizzi${s.schizzi.length > 2 ? ' figure-tec' : ''}`}>{s.schizzi.map((f) => <figure class={f.img.height > f.img.width ? 'ver' : undefined}><Foto img={f.img} alt={f.didascalia} didascalia={f.didascalia} sizes="(min-width: 56rem) 60vw, 100vw" /><figcaption>{f.didascalia}</figcaption></figure>)}</div>}
             {s.figure.length > 0 && <div class="schizzi figure-tec">{s.figure.map((f) => <figure class={f.img.height > f.img.width ? 'ver' : undefined}><Foto img={f.img} alt={f.didascalia} didascalia={f.didascalia} sizes="(min-width: 56rem) 30vw, 100vw" /><figcaption>{f.didascalia}</figcaption></figure>)}</div>}
             {s.tabella && <dl class="tabella">{s.tabella.map((r) => <div><dt>{r.voce}</dt><dd>{r.valore}</dd></div>)}</dl>}

@@ -65,6 +65,7 @@ collections:
           - {name: titolo, label: Titolo della sezione, widget: string}
           - name: testo
             label: Paragrafi
+            hint: "Per citare un altro progetto con il link: [Casa San Giuseppe](casa-san-giuseppe), cioè il nome e poi l'ultima parte dell'indirizzo della sua pagina."
             widget: list
             field: {name: paragrafo, label: Paragrafo, widget: text}
           - name: figure
