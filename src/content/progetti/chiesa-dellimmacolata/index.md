@@ -38,6 +38,9 @@ sezioni:
   testo:
   - 'Il soffitto della navata centrale misura 19,35 per 8,12 metri e sta a 15,40 metri da terra. È una griglia di 5 per 14 moduli quadrati: 48 cassettoni di tre tipi, diversi per il fondo e per il rosone, due croci con gli stemmi del vescovo Giambattista Ricci e di papa Leone XIII e, al centro, la Vergine Immacolata. Il gusto è quello archeologico di fine Ottocento: base gialla, fondi rossi e azzurri, decori bianchi, modanature dorate.'
   - 'Tutto è in stucco: strati di gesso modellati su una stuoia di canne, inchiodata a travi e travicelli e appesa alle capriate. Le navate laterali, a 9 metri, ripetono lo stesso disegno su moduli più piccoli.'
+  accanto:
+  - img: ./img/d-dettaglio-cassettonato.jpg
+    didascalia: 'Il soffitto della navata centrale in sezione: cassettone, cornici e fregio con le mensole, dal rilievo in scala 1:5'
   tuttoschermo:
   - img: ./img/i-soffitto.jpg
     didascalia: 'Il rilievo a colori: una parte della navata centrale, con una delle due croci e il campo della Vergine'
@@ -48,8 +51,8 @@ sezioni:
   - La chiesa sorge su corso Cavour, su progetto dell'architetto fermano Giuseppe Rossi. La prima pietra è del 20 agosto 1893; l'inaugurazione, dello stesso giorno del 1905. Le decorazioni di soffitto, cornicioni, archi e capitelli sono di Lorenzo Natali, su disegni e modelli del Rossi. La facciata arriva nel 1917, con i mosaici di Angelo Gianese e le statue di Giulio Tadolini.
   - 'L''impianto è a tre navate, con abside e cappelle laterali: 30 metri per 22. Otto colonne monolitiche di marmo rosso Verona reggono le arcate, e all''interno ogni superficie è decorata in marmi, stucchi e pitture.'
   accanto:
-  - img: ./img/d-dettaglio-cassettonato.jpg
-    didascalia: 'Il soffitto della navata centrale in sezione: cassettone, cornici e fregio con le mensole, dal rilievo in scala 1:5'
+  - img: ./img/d-facciata.jpg
+    didascalia: 'La facciata su corso Cavour, con i mosaici del timpano e delle lunette: dal rilievo'
     intera: true
   tuttoschermo:
   - img: ./img/i-aula.jpg
