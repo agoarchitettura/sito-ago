@@ -3,31 +3,52 @@ introduzione: Ago Architettura è una società tra professionisti con sede a Mac
 soci:
   - nome: Emanuele Zippilli
     foto: /img-soci/emanuele-zippilli.jpg
-    testo: Architetto. Progetto e direzione lavori; restauro e consolidamento di edifici storici e monumentali. Membro esperto per i beni storico-culturali della Commissione Edilizia Specialistica del Comune di Macerata dal 2016 al 2023; BIM manager.
+    ruolo: "Architetto. Amministratore unico."
+    settori: "Nuova edificazione, restauro e consolidamento di edifici storici e monumentali, ricostruzione post-sisma, arredo urbano e spazi pubblici."
+    attivita: "Gestione dello studio, dei progetti e dei processi BIM; sviluppo di strumenti gestionali e di intelligenza artificiale."
+    qualifiche: ""
     competenze: [90, 50, 90, 80, 70, 90, 30, 50]
   - nome: Gabriele Cardarelli
     foto: /img-soci/gabriele-cardarelli.jpg
-    testo: Architetto. Progetto e direzione lavori architettonica e impiantistica; sicurezza nei cantieri; progettazione energetica. Certificatore di sostenibilità energetico-ambientale (Protocollo ITACA, elenco regionale delle Marche) e tecnico competente in acustica.
+    ruolo: "Architetto. Socio."
+    settori: "Ricostruzione post-sisma, restauro di edifici di culto, progettazione energetica e impianti, acustica, stime immobiliari."
+    attivita: ""
+    qualifiche: "Tecnico competente in acustica (elenco nazionale ENTECA). Certificatore Protocollo ITACA. Coordinatore della sicurezza."
     competenze: [75, 65, 70, 40, 85, 80, 85, 90]
   - nome: Marta Massetani
     foto: /img-soci/marta-massetani.jpg
-    testo: Architetto. Restauro e consolidamento di edifici storici e monumentali; perfezionamento post-laurea in restauro architettonico e recupero edilizio, urbano e ambientale (Università Roma Tre); valutatore AeDES.
+    ruolo: "Architetto. Socia."
+    settori: "Restauro e consolidamento di edifici storici e monumentali, ricostruzione post-sisma, recupero edilizio, spazi pubblici, sostenibilità ambientale."
+    attivita: ""
+    qualifiche: "Esperta certificata in Criteri Ambientali Minimi (CAM) per l'edilizia. Perfezionamento in restauro architettonico (Università Roma Tre). Valutatrice AeDES."
     competenze: [70, 35, 90, 75, 55, 80, 60, 85]
   - nome: Paolo Orlandi
     foto: /img-soci/paolo-orlandi.jpg
-    testo: Architetto. Progetto e direzione lavori; interior design; coordinamento della sicurezza nei cantieri.
+    ruolo: "Architetto. Socio."
+    settori: "Ricostruzione post-sisma, ristrutturazione, interni, arredo urbano, sicurezza nei cantieri."
+    attivita: "Amministrazione e contabilità dello studio."
+    qualifiche: "Coordinatore della sicurezza."
     competenze: [70, 80, 55, 50, 60, 70, 90, 30]
   - nome: Pasquale Rinaldi
     foto: /img-soci/pasquale-rinaldi.jpg
-    testo: Architetto. Progetto e direzione lavori; progettazione energetica; allestimenti e spazi commerciali; interior design; BIM coordinator.
+    ruolo: "Architetto. Socio."
+    settori: "Edilizia residenziale, ricostruzione post-sisma, riqualificazione energetica dei condomini, allestimenti e spazi commerciali, interni."
+    attivita: "Coordinamento della produzione CAD e BIM."
+    qualifiche: ""
     competenze: [75, 80, 45, 55, 75, 65, 50, 70]
   - nome: Giulia Terrè
     foto: /img-soci/giulia-terre.jpg
-    testo: Architetto. Progetto e direzione lavori; BIM specialist.
+    ruolo: "Architetto. Socia."
+    settori: "Edilizia residenziale, ricostruzione post-sisma, interni, modellazione BIM."
+    attivita: ""
+    qualifiche: ""
     competenze: [70, 80, 50, 30, 40, 45, 30, 30]
   - nome: Mattia Gigli
     foto: /img-soci/mattia-gigli.jpg
-    testo: Architetto. Progetto e direzione lavori; BIM specialist.
+    ruolo: "Architetto. Socio."
+    settori: "Edilizia residenziale, ricostruzione post-sisma, modellazione BIM."
+    attivita: ""
+    qualifiche: ""
     competenze: [70, 50, 60, 30, 55, 60, 30, 45]
 competenze_assi:
   - { breve: "Progettazione", nome: "progettazione architettonica" }

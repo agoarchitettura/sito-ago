@@ -190,7 +190,10 @@ collections:
             fields:
               - {name: nome, label: Nome, widget: string}
               - {name: foto, label: Ritratto (verticale 4:5), widget: image, required: false, media_folder: /public/img-soci, public_folder: /img-soci}
-              - {name: testo, label: Testo, widget: text}
+              - {name: ruolo, label: Titolo e ruolo, widget: string, hint: "Es. Architetto. Socio."}
+              - {name: settori, label: Settori, widget: text}
+              - {name: attivita, label: Attività nello studio, widget: text, required: false}
+              - {name: qualifiche, label: Qualifiche e certificazioni, widget: text, required: false, hint: "Solo quelle documentate e in corso di validità."}
               - name: competenze
                 label: Competenze (grafico, da 0 a 100)
                 hint: "Otto valori, nell'ordine: progettazione architettonica, interni, restauro, paesaggio, urbanistica, direzione lavori, sicurezza, energia. Non aggiungere né togliere valori."
