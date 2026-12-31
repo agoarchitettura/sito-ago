@@ -9,7 +9,7 @@ locale: it
 site_url: https://www.ago.archi
 display_url: https://www.ago.archi
 # Con il passaggio al dominio definitivo: https://www.ago.archi/favicon.svg
-logo_url: https://www.ago.archi/sito-ago/favicon.svg
+logo_url: https://www.ago.archi/favicon.svg
 
 # Immagini non legate a una scheda (non usate: ogni scheda ha la sua cartella img/)
 media_folder: public/media

@@ -14,7 +14,7 @@ const s = leggi('sito');
 const url = new URL(Astro.url.pathname, Astro.site);
 const t = home ? `${s.nome} — ${s.motto}` : `${titolo} — ${s.nome}`;
 const d = descrizione ?? 'Società di progettazione di architetti a Macerata: progetto, restauro e direzione lavori per enti pubblici e committenti privati.';
-const og = immagine ? new URL(immagine, Astro.site).href : new URL('/favicon.svg', Astro.site).href;
+const og = immagine ? new URL(immagine, Astro.site).href : new URL('/anteprima.jpg', Astro.site).href;
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization', name: s.nome, legalName: s.ragione_sociale, url: String(Astro.site),
   logo: new URL('/favicon.svg', Astro.site).href, email: s.email, telephone: s.telefono_internazionale, vatID: `IT${s.piva}`,
