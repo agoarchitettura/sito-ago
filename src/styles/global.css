@@ -211,6 +211,7 @@ details.en p{max-width:44rem;color:var(--grafite)}
 .aree p{color:var(--grafite);margin:0}
 .card[hidden]{display:none}
 .documento{max-width:46rem;margin:0 auto;padding:3rem 1rem 2rem}
+.documento .logo-hal{display:block;width:7rem;height:7rem;margin:0 0 1.5rem}
 .documento h1{font-family:var(--titoli);font-weight:500;font-size:2.25rem;line-height:1.2;margin:0 0 1rem}
 .documento h2{font-family:var(--titoli);font-weight:500;font-size:1.5rem;margin:2.25rem 0 .5rem}
 .documento hr{border:0;border-top:1px solid var(--linea);margin:2.5rem 0}
