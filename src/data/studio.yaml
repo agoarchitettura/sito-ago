@@ -59,8 +59,6 @@ competenze_assi:
   - { breve: "Direzione|lavori", nome: "direzione lavori" }
   - { breve: "Sicurezza", nome: "coordinamento della sicurezza" }
   - { breve: "Sostenibilità", nome: "sostenibilità ambientale ed energetica" }
-competenze_nota: "Nei grafici, le competenze di ciascuno da 0 a 100:"
-nota_soci: Siamo iscritti all'Ordine degli Architetti PPC di Macerata. Lo studio è iscritto all'elenco speciale dei professionisti per la ricostruzione post-sisma 2016.
 metodo_introduzione: Teniamo al servizio del committente. Ogni incarico rispetta tempi e costi concordati, e comincia ascoltando.
 metodo_percorso: ["Primo studio", "Fine del cantiere"]
 metodo:

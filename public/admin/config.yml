@@ -218,9 +218,7 @@ collections:
             summary: '{{fields.nome}}'
             fields:
               - {name: breve, label: Nome breve (sul grafico), widget: string, hint: "La barra | manda a capo."}
-              - {name: nome, label: Nome intero (nella nota), widget: string}
-          - {name: competenze_nota, label: Nota sotto i grafici, widget: string, required: false, hint: "Il sito aggiunge da solo l'elenco degli assi."}
-          - {name: nota_soci, label: Nota sotto i soci, widget: text}
+              - {name: nome, label: Nome intero (per i lettori di schermo), widget: string}
           - {name: metodo_introduzione, label: Introduzione al metodo, widget: text}
           - name: metodo_percorso
             label: Percorso (inizio e fine della linea)
