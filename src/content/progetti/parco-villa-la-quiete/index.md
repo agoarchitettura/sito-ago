@@ -46,7 +46,7 @@ sezioni:
   - 'Il parco si articola in quattro ambiti, che il progetto rilegge insieme. L''atrio d''ingresso (1) è una macchina scenografica: un tridente di viali, chiuso da una quinta di lecci, converge sulla Casa del Giardiniere. Attorno alla Casa di Villa, disegnata da Valadier, si dispongono i giardini formali e il roseto (2). Il bosco cappuccino conserva i tracciati cinquecenteschi del convento e custodisce il gazebo neogotico (3). L''orto pomario è un giardino pensile sostenuto da imponenti murature di sostruzione, con la serra neogotica (4).'
   tuttoschermo:
   - img: ./img/q-planimetria.jpg
-    didascalia: 'I quattro ambiti: 1 atrio d''ingresso, 2 villa e roseto, 3 bosco, 4 orto pomario · base aerea Google'
+    didascalia: 'I quattro ambiti: 1 atrio d''ingresso, 2 villa e roseto, 3 bosco, 4 orto pomario · base elaborato: estratto da Google Maps'
     intera: true
 - titolo: Mille anni di storie
   testo:

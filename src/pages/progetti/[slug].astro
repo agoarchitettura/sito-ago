@@ -30,8 +30,9 @@ const grafici: Record<string, string> = Object.fromEntries(
     <dl class="matrice">{d.dati.map((v) => <div><dt>{v.voce}</dt><dd>{v.valore}</dd></div>)}</dl>
     {d.sezioni.map((s, k) => (
       <>
-        <div class="sez">
-          <div><p class="etichetta">{k === 0 ? 'Il progetto' : ''}</p><h2>{s.titolo}</h2>{s.accanto.length > 0 && <div class={`accanto${s.accanto.length > 1 ? ' piu' : ''}`}>{s.accanto.map((f) => <figure><Foto img={f.img} alt={f.didascalia} didascalia={f.didascalia} sizes={s.accanto.length > 1 ? '(min-width: 56rem) 20vw, 50vw' : '(min-width: 56rem) 40vw, 100vw'} /><figcaption>{f.didascalia}</figcaption></figure>)}</div>}</div>
+        <div class={s.accanto.length > 0 ? 'sez con-foto' : 'sez'}>
+          <div class="tit"><p class="etichetta">{k === 0 ? 'Il progetto' : ''}</p><h2>{s.titolo}</h2></div>
+          {s.accanto.length > 0 && <div class={`accanto${s.accanto.length > 1 ? ' piu' : ''}`}>{s.accanto.map((f) => <figure><Foto img={f.img} alt={f.didascalia} didascalia={f.didascalia} sizes={s.accanto.length > 1 ? '(min-width: 56rem) 20vw, 50vw' : '(min-width: 56rem) 40vw, 100vw'} /><figcaption>{f.didascalia}</figcaption></figure>)}</div>}
           <div class="testo">
             {s.testo.map((t) => <p set:html={conLink(t, slug)} />)}
             {s.schizzi.length > 0 && <div class={`schizzi${s.schizzi.length > 2 ? ' figure-tec' : ''}`}>{s.schizzi.map((f) => <figure class={f.img.height > f.img.width ? 'ver' : undefined}><Foto img={f.img} alt={f.didascalia} didascalia={f.didascalia} sizes="(min-width: 56rem) 60vw, 100vw" /><figcaption>{f.didascalia}</figcaption></figure>)}</div>}
