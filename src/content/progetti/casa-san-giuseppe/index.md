@@ -3,6 +3,8 @@ titolo: Casa San Giuseppe
 sottotitolo: Residenza e cappella per la Fraternità San Carlo Borromeo, Corridonia
 sintesi: 'Residenza e cappella per la Fraternità San Carlo Borromeo: tre volumi sotto un''unica copertura, tra le colline verso l''Adriatico.'
 categoria: New rural
+altre_categorie:
+- Nuova edificazione
 stato: Realizzato
 luogo: Corridonia
 anni: 2013–2017

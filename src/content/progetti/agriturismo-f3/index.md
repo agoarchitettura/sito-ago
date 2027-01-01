@@ -3,6 +3,8 @@ titolo: Agriturismo F3
 sottotitolo: Tre piccoli volumi a capanna al posto di un antico fienile, Montecassiano
 sintesi: 'Studio di fattibilità per una struttura agrituristica a Montecassiano: tre capanne accostate che scendono lungo il pendio, accanto a una casa colonica censita.'
 categoria: New rural
+altre_categorie:
+- Nuova edificazione
 stato: Progetto
 luogo: Montecassiano
 anni: '2023'

@@ -23,6 +23,8 @@ const progetti = defineCollection({
       sottotitolo: z.string(),
       sintesi: z.string(),
       categoria: z.enum(CATEGORIE),
+      // fino a due categorie in più: il progetto compare anche sotto questi filtri; colore ed etichetta restano della principale
+      altre_categorie: z.preprocess((v) => v ?? [], z.array(z.enum(CATEGORIE)).max(2)),
       stato: z.enum(['Progetto', 'In costruzione', 'Realizzato']),
       luogo: z.string(),
       anni: z.string(),

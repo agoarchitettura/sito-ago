@@ -3,6 +3,8 @@ titolo: Casa la Memorata
 sottotitolo: Un annesso agricolo ricostruito come piccola casa rurale, Sant'Angelo in Pontano
 sintesi: 'Un piccolo annesso agricolo diventa una casa di due piani: due capanne affiancate in laterizio, il campanile a vela, la vista sulle colline.'
 categoria: New rural
+altre_categorie:
+- Nuova edificazione
 stato: Realizzato
 luogo: Sant'Angelo in Pontano
 anni: 2020–2022

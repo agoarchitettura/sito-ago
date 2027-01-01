@@ -37,7 +37,8 @@ collections:
       - {name: titolo, label: Titolo, widget: string, hint: "Il nome del progetto sul sito. Mai il nome di un committente privato."}
       - {name: sottotitolo, label: Sottotitolo, widget: string}
       - {name: sintesi, label: Sintesi, widget: text, hint: "Una o due frasi: compare nelle anteprime e nei motori di ricerca."}
-      - {name: categoria, label: Categoria, widget: select, options: [Restauro, Nuova edificazione, Arredo urbano e light design, Architettura rurale, New rural, Sport, Interni]}
+      - {name: categoria, label: Categoria principale, hint: "Dà il colore e l'etichetta alla scheda.", widget: select, options: [Restauro, Nuova edificazione, Arredo urbano e light design, Architettura rurale, New rural, Sport, Interni]}
+      - {name: altre_categorie, label: Altre categorie, widget: select, multiple: true, max: 2, required: false, hint: "Facoltative, al massimo due: il progetto compare anche sotto questi filtri. Non ripetere la principale.", options: [Restauro, Nuova edificazione, Arredo urbano e light design, Architettura rurale, New rural, Sport, Interni]}
       - {name: stato, label: Stato, widget: select, options: [Progetto, In costruzione, Realizzato]}
       - {name: luogo, label: Luogo, widget: string}
       - {name: anni, label: Anni, widget: string, hint: "Es. 2018–2026 oppure Dal 2021"}
