@@ -25,7 +25,7 @@ dati:
 - voce: Ruolo dello studio
   valore: Consulenza per la seconda perizia di variante e direzione operativa per gli aspetti architettonici
 - voce: Con
-  valore: prof. arch. Paolo Marconi, arch. Giorgio Della Longa, arch. Michele Zampilli (progetto architettonico) · arch. Michele Zampilli (direzione dei lavori) · ing. Mario Capellari, ing. Giovanni Cangi (strutture) · arch. Antonio Pagnanelli (assistenza alla direzione dei lavori)
+  valore: prof. arch. Paolo Marconi, arch. Giorgio Della Longa, arch. Michele Zampilli (progetto architettonico) · arch. Michele Zampilli (direzione dei lavori) · ing. Mario Capellari, ing. Giovanni Cangi, ing. Alberto Chiappini (progetto strutturale) · arch. Antonio Pagnanelli (assistenza alla direzione dei lavori)
 - voce: Allestimento museale
   valore: Successivo al restauro, curato da altri
 - voce: Dimensioni
@@ -56,32 +56,52 @@ sezioni:
     didascalia: 'Una delle due volte nuove, nel museo delle carrozze. Allestimento museale di altri'
 - titolo: Disegnare ogni mattone
   testo:
-  - 'Una volta lunettata si decide negli spigoli, dove le superfici si incontrano e i mattoni devono intrecciarsi. Per questo lo studio l''ha costruita prima in un modello tridimensionale: le centine, il tavolato, le lunette, poi i corsi, dal peduccio alla chiave.'
-  - 'Ogni passaggio è un disegno; la centina e i primi corsi si ritrovano nelle foto del cantiere.'
+  - 'Una volta lunettata si decide lungo gli spigoli delle unghie, dove la botte e la lunetta si incontrano e ogni mattone va tagliato su misura. Per questo lo studio l''ha costruita prima in un modello tridimensionale: le centine, il tavolato, le lunette, poi i corsi, dal peduccio alla chiave.'
   accanto:
   - img: ./img/d-volta-dettaglio.jpg
-    didascalia: L'intreccio dei mattoni lungo lo spigolo
+    didascalia: Il taglio dei mattoni lungo lo spigolo dell'unghia
   tuttoschermo:
   - img: ./img/d-volta-modello.jpg
     didascalia: 'La costruzione in sei passaggi: centine, tavolato, lunette, primi corsi, volta completa, intradosso'
     intera: true
-- titolo: Rinforzare senza appesantire
+- titolo: Consolidare con tecniche e materiali tradizionali
   testo:
-  - 'Lo spaccato racconta il resto del consolidamento, dal tetto al seminterrato. I punti rossi segnano gli interventi: le capriate recuperate, i solai di legno rinforzati con tavolati incrociati, le due volte in basso.'
-  - 'Le murature sono ricucite con mattoni pieni e calce, i tiranti collegano le pareti. Il palazzo resta di legno, mattoni e pietra, com''era nato.'
+  - 'Gli edifici storici hanno spesso già i loro presidi contro il terremoto: catene, tiranti, muri ben ammorsati fra loro. Anche qui il cantiere ne ha ritrovati, nascosti sopra le volte e fissati alle travi dei solai. Il progetto strutturale dell''ing. Giovanni Cangi riparte da queste tecniche premoderne, le migliora e mette da parte i materiali troppo rigidi, estranei al modo in cui il palazzo è costruito.'
+  - 'Le murature sono risarcite a «scuci e cuci»: il tratto lesionato si smonta e si ricostruisce con mattoni pieni e malta di calce. Nuovi tiranti tengono insieme le pareti opposte. Nello spaccato i punti rossi segnano gli interventi, dalle capriate alle volte del seminterrato.'
   accanto:
   - img: ./img/d-spaccato.jpg
-    didascalia: 'Spaccato dell''ala occidentale, dal tetto alle volte'
+    didascalia: 'Spaccato dell''ala occidentale, dal tetto alle volte. Progetto strutturale: ing. Giovanni Cangi'
+  tuttoschermo:
+  - img: ./img/i-volte-sopra.jpg
+    didascalia: 'Le volte antiche viste da sopra, liberate dal riempimento'
+- titolo: 'I solai: legno nuovo accanto all''antico'
+  testo:
+  - 'Le travi antiche restano al loro posto. Sopra i cassettoni dipinti sono stesi due tavolati incrociati, con travi di rinforzo collegate a quelle esistenti: il solaio diventa un piano rigido, che in caso di sisma lega i muri fra loro.'
+  - 'Un profilo metallico corre lungo le pareti e le trattiene con barre e piastre. Nei punti di ancoraggio il ferro si apre a Y per distribuire lo sforzo, come nei tiranti originari ritrovati sopra le volte. Dove c''era da conservare il pavimento antico si è lavorato da sotto, affiancando travi nuove alle vecchie.'
+  accanto:
+  - img: ./img/s-travi.jpg
+    didascalia: Le travi antiche scoperte
+  - img: ./img/s-tavolato.jpg
+    didascalia: I tavolati e le travi di rinforzo
+  - img: ./img/s-tirante.jpg
+    didascalia: Un tirante antico a Y
+  - img: ./img/s-piatti.jpg
+    didascalia: Il nuovo ancoraggio a Y
+  tuttoschermo:
+  - img: ./img/d-solaio.jpg
+    didascalia: 'Il solaio sopra un soffitto a cassettoni: in marrone le travi antiche, in chiaro il legno nuovo, in rosso i collegamenti metallici. Progetto strutturale: ing. Giovanni Cangi'
+    intera: true
 - titolo: La pietra, finestra per finestra
   testo:
-  - 'Le mostre delle finestre su via Don Minzoni e via Zara sono in pietra d''Istria. Ognuna ha avuto due disegni gemelli: il rilievo del degrado, con fratture, lacune e pezzi instabili, e il progetto, che a ogni segno risponde con una cucitura, una stuccatura o un tassello.'
+  - 'Le mostre delle finestre su via Don Minzoni e via Zara sono in pietra d''Istria. Il restauro comincia dalla mappatura del degrado: ogni finestra è rilevata e su di essa sono riportate lesioni, fratture, lacune ed elementi in equilibrio precario. Fra le cause ci sono i ferri di ancoraggio, che arrugginendo si dilatano e spaccano la pietra.'
+  - 'Sulla stessa base il progetto assegna a ogni degrado il suo intervento: cuciture con barre di acciaio inossidabile per le parti fratturate, tasselli di pietra per le mancanze, stuccatura dei giunti e delle piccole lacune, rimozione o trattamento dei ferri ossidati.'
   - 'Le parti scolpite sono state integrate solo dove serviva, partendo dai calchi.'
   accanto:
   - img: ./img/i-conchiglia.jpg
     didascalia: Una mostra dopo il restauro
   tuttoschermo:
   - img: ./img/d-mostre.jpg
-    didascalia: 'La stessa finestra: a sinistra il rilievo del degrado, a destra il progetto di restauro'
+    didascalia: 'La stessa finestra: a sinistra la mappatura del degrado, a destra gli interventi di restauro'
     intera: true
 - titolo: Tre Ercole arrivati dal mare
   testo:
@@ -125,10 +145,26 @@ cronologia:
   titolo: I mattoni
   testo: I corsi partono dallo spigolo della lunetta.
   img: ./img/c-02.jpg
+- data: Settembre 2004
+  titolo: La volta finita
+  testo: 'Il dorso della volta, con gli archi di rinforzo in mattoni.'
+  img: ./img/c-03.jpg
+- data: Marzo 2005
+  titolo: Il tetto
+  testo: 'Il tavolato di abete e, in cima ai muri, la cerchiatura metallica.'
+  img: ./img/c-06.jpg
 - data: Aprile 2005
-  titolo: Le coperture
+  titolo: Sotto le coperture
   testo: 'Sotto il tetto aperto, la volta di canne vista dall''alto.'
   img: ./img/c-04.jpg
+- data: Aprile 2005
+  titolo: Le travi
+  testo: 'L''orditura nuova poggia sulle travi principali, rinforzate con funi metalliche.'
+  img: ./img/c-07.jpg
+- data: Settembre 2005
+  titolo: Le volte leggere
+  testo: 'Le centine di legno, pronte a ricevere l''incannucciato.'
+  img: ./img/c-08.jpg
 - data: Maggio 2006
   titolo: Le statue
   testo: Protette dentro il ponteggio durante i lavori sulla corte.
