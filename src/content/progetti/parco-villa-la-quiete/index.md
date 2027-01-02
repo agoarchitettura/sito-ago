@@ -106,7 +106,7 @@ sezioni:
     didascalia: La serra con la nuova copertura vetrata
 - titolo: Il gazebo neogotico
   testo:
-  - 'Nel punto più alto del parco il gazebo è un padiglione ottagonale con archi a sesto acuto, ispirato ai repertori di Johann Gottfried Grohmann (1805). La copertura a pagoda era crollata: il progetto ne ricostruisce geometria e volume con una struttura in acciaio e un manto in lamiera di rame, riconoscibili come nuovi secondo il principio della distinguibilità.'
+  - 'Nel punto più alto del parco il gazebo è un padiglione ottagonale con archi a sesto acuto, ispirato ai repertori di Johann Gottfried Grohmann (1805). La copertura a pagoda era crollata: il progetto ne ricostruisce geometria e volume con una struttura in acciaio, progettata dall''ing. Chiara Antolini, e un manto in lamiera di rame, riconoscibili come nuovi secondo il principio della distinguibilità.'
   - Le murature in laterizio sono state restaurate con mattoni fatti a mano e calce naturale.
   accanto:
   - img: ./img/q-gazebo.jpg
@@ -151,7 +151,7 @@ cronologia:
   img: ./img/q-serra-profili-nuovi.jpg
 - data: Aprile 2025
   titolo: La struttura del gazebo
-  testo: La nuova copertura portata in quota con la gru.
+  testo: 'La nuova copertura portata in quota con la gru. Progetto strutturale dell''ing. Chiara Antolini.'
   img: ./img/q-gazebo-gru.jpg
 - data: Maggio 2025
   titolo: Il rame
