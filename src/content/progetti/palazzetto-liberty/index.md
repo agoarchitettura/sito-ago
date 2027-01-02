@@ -1,7 +1,7 @@
 ---
 titolo: Palazzetto Liberty
 sottotitolo: Miglioramento sismico e restauro delle facciate di un palazzetto di piazza Mazzini, Macerata
-sintesi: 'Un palazzetto degli anni Trenta riparato con i materiali e le tecniche dell''edificio: murature ricucite, solai e copertura in legno, e la finta cortina laterizia delle facciate ritrovata.'
+sintesi: 'Un palazzetto liberty riparato con materiali compatibili e tecniche tradizionali: murature ricucite, solai e copertura in legno, e la finta cortina laterizia delle facciate recuperata.'
 categoria: Restauro
 stato: Realizzato
 luogo: Macerata, piazza Mazzini
@@ -44,18 +44,19 @@ sezioni:
   - img: ./img/q-storica.jpg
     didascalia: Il palazzetto in una fotografia storica
   extra: mazzini-fasi
-- titolo: Il colore ritrovato
+- titolo: La finitura originaria
   testo:
-  - 'La tinta rosa uniforme che copriva le facciate non era quella originaria. Una fotografia d''epoca, i giunti ancora leggibili sull''intonaco e gli edifici coevi della città raccontano una finta cortina laterizia, dal giallo al rosso, con cornici chiare e infissi a contrasto.'
-  - Il progetto ripristina quella finitura, ripara cornici e bugnato, consolida i medaglioni e restituisce, tono su tono, la profondità dei piani. Gli infissi sono grigio tortora, in accordo con le bugne.
+  - 'Il restauro delle facciate nasce da uno studio storico e dall''osservazione diretta. Una fotografia degli anni Trenta, i giunti ancora leggibili sull''intonaco e gli edifici coevi della città documentano la finitura originaria: una finta cortina laterizia, cioè un intonaco che imita i mattoni a vista, dal giallo al rosso, con cornici chiare e infissi a contrasto.'
+  - Il progetto conserva quanto è arrivato fino a noi e ripristina la cortina. Cornici e bugnato sono reintegrati, i medaglioni consolidati; tono su tono, la facciata ritrova la profondità dei piani. Gli infissi sono grigio tortora, in accordo con le bugne.
   tuttoschermo:
   - img: ./img/q-tre-stagioni.jpg
     didascalia: 'Tre stagioni della facciata: la cortina originaria, la tinta rosa prima dei lavori, la cortina ripristinata'
     intera: true
-- titolo: Riparare con i materiali dell'edificio
+- titolo: Riparare con materiali compatibili
   testo:
-  - 'Dopo il sisma del 2016 l''edificio, in muratura portante con solai e tetto di legno, era inagibile. L''intervento è un miglioramento sismico guidato da un principio: avvicinarsi di continuo alla realtà materica dell''edificio, e verificare ogni scelta sul manufatto.'
-  - Le lesioni sono ricucite con lo scuci-cuci, i solai più degradati rifatti in legno e collegati ai muri, volte e archi rinforzati con rete d'acciaio e geomalta. A ogni piano una cerchiatura d'acciaio, con i diatoni e le fasce sulle pareti perimetrali, forma la «scatola muraria» che tiene insieme il palazzetto.
+  - 'L''edificio è in muratura portante, con solai e tetto di legno. Il miglioramento sismico, dopo i danni del 2016, segue un principio: avvicinarsi di continuo alla realtà materica e architettonica dell''edificio. La conoscenza cresce durante i lavori, e ogni scelta si verifica sul manufatto.'
+  - 'Il progetto strutturale dell''ing. Ainelen Daniela Bracalente è di tipo conservativo: ripara, integra o sostituisce con materiali analoghi o compatibili. Le lesioni si risarciscono a «scuci e cuci», sostituendo i mattoni rotti per ridare continuità al muro; i solai più degradati sono rifatti in legno e pianelle di recupero, e collegati alle pareti; volte e archi sono rinforzati con rete d''acciaio e geomalta.'
+  - 'A questi si aggiungono i presidi antisismici: a ogni piano una cerchiatura d''acciaio, con fasce e diatoni (elementi che legano i due paramenti del muro), forma la «scatola muraria» che fa lavorare insieme le pareti.'
 - titolo: Una copertura nuova, la ventaglia al suo posto
   testo:
   - 'La copertura è nuova: orditura in legno lamellare, controventi d''acciaio, tavolato di abete, isolamento e i coppi di recupero ricollocati. La ventaglia di rame e il tavolato con i rosoni, fra gli elementi più qualificanti del palazzetto, sono stati smontati e rimontati al loro posto, sotto il nuovo tetto.'
@@ -99,7 +100,7 @@ cronologia:
 superfici: []
 disegni:
 - img: ./img/d-murature.jpg
-  didascalia: Gli interventi sulle murature e sul solaio, piano terzo
+  didascalia: 'Gli interventi sulle murature e sul solaio, piano terzo. Progetto strutturale dell''ing. Ainelen Daniela Bracalente'
 - img: ./img/d-ventaglia-r.jpg
   didascalia: La sezione della copertura sopra la ventaglia
 galleria: []

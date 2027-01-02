@@ -1,7 +1,7 @@
 ---
 titolo: Parco e giardino storico di Villa La Quiete
 sottotitolo: Recupero e valorizzazione del parco, del giardino storico e delle architetture annesse, Treia
-sintesi: 'Un parco ottocentesco restaurato come monumento vivente: serra e gazebo neogotici, murature di sostruzione, orto pomario, roseto e luce, con materiali compatibili e senza falsi storici.'
+sintesi: 'Un parco ottocentesco restaurato come monumento vivente: architetture neogotiche, murature di sostruzione, orto pomario, roseto e luce, con tecniche premoderne e materiali compatibili.'
 categoria: Restauro
 stato: Realizzato
 luogo: Treia (MC)
@@ -57,8 +57,8 @@ sezioni:
     didascalia: La Casa di Villa, di Giuseppe Valadier, vista dal roseto
 - titolo: Restaurare un monumento vivente
   testo:
-  - 'Il parco è un monumento vivente: architetture, murature, alberi e coltivazioni sono tutti materia di restauro. L''intervento segue la Carta di Firenze e le Linee guida per il restauro dei giardini storici, e riporta il parco al suo disegno storico.'
-  - 'Le scelte sono maturate in cantiere, con indagini su intonaci e malte, campionature in sito e un dialogo costante con la Soprintendenza: conservare il più possibile e aggiungere il necessario. I materiali sono quelli della tradizione locale: legno, acciaio, laterizio e calce naturale. I viali sono in ghiaia stabilizzata con bordure in acciaio corten, permeabili e accessibili.'
+  - 'Il parco è un monumento vivente: architetture, murature, alberi e coltivazioni sono tutti materia di restauro. L''intervento segue la Carta di Firenze e le Linee guida per il restauro dei giardini storici: dallo studio delle fonti e delle stratificazioni ricava il disegno storico del parco, e lo recupera.'
+  - 'Le scelte sono maturate in cantiere, con indagini su intonaci e malte, campionature in sito e un dialogo costante con la Soprintendenza: conservare il più possibile e aggiungere solo il necessario. Tecniche premoderne e materiali compatibili con quelli storici (legno, acciaio, laterizio, calce naturale) durano nel tempo e si mantengono con facilità. I viali sono in ghiaia stabilizzata con bordure in acciaio corten, permeabili e accessibili.'
   tuttoschermo:
   - img: ./img/q-giardiniere-viale.jpg
     didascalia: La Casa del Giardiniere, in fondo al viale d'ingresso
@@ -83,14 +83,14 @@ sezioni:
     didascalia: Il particolare di progetto
 - titolo: L'orto pomario
   testo:
-  - L'orto pomario torna a essere un serbatoio di agrobiodiversità, con antiche cultivar di fruttiferi e specie ortive allevate con le tecniche ottocentesche del «fusetto» e del «vaso basso», ricavate dai cataloghi storici. I parterre sono definiti da bordure in laterizio fatto a mano; le antiche vasche raccolgono l'acqua piovana delle architetture vicine per l'irrigazione. I parapetti in ferro hanno un disegno semplice e lineare, con finitura opaca color corten.
+  - L'orto pomario torna a essere un serbatoio di agrobiodiversità, con antiche cultivar di fruttiferi e specie ortive allevate con le tecniche ottocentesche del «fusetto» e del «vaso basso», ricavate dai cataloghi storici. I parterre sono definiti da bordure in laterizio fatto a mano; le antiche vasche raccolgono l'acqua piovana delle architetture vicine per l'irrigazione.
   tuttoschermo:
   - img: ./img/q-orto-ortive.jpg
     didascalia: Le ortive e, sullo sfondo, il muro di sostruzione e la villa
 - titolo: Murature che reggono il giardino
   testo:
-  - Il parco è sostenuto da murature controterra di sei tipologie, riconducibili a varie fasi edilizie. Dopo il lavaggio a bassissima pressione, le connessure incoerenti sono state scarnite e le murature riprese con conci in arenaria e laterizi simili agli esistenti.
-  - 'La malta è stata scelta dopo l''analisi di sette campioni di muratura ottocentesca: una calce idraulica naturale di colore nocciola chiaro, come l''originale, stuccata «a raso» secondo la pratica costruttiva locale. Con i primi cicli di umidità i muri hanno acquisito da soli le variazioni di colore dell''invecchiamento naturale.'
+  - Il parco è sostenuto da murature controterra di sei tipologie, riconducibili a varie fasi edilizie. Dopo il lavaggio a bassissima pressione, le connessure incoerenti, cioè i giunti che non tenevano più, sono state scarnite e le mancanze integrate con conci in arenaria e laterizi simili agli esistenti.
+  - 'La malta è stata scelta dopo l''analisi di sette campioni di muratura ottocentesca: una calce idraulica naturale di colore nocciola chiaro, come l''originale, stuccata «a raso» secondo la pratica costruttiva locale.'
   accanto:
   - img: ./img/q-muro-scarnito.jpg
     didascalia: Il paramento con le connessure scarnite, prima della ripresa
@@ -99,15 +99,15 @@ sezioni:
     didascalia: Le murature di sostruzione sul fronte dell'orto pomario
 - titolo: La serra neogotica
   testo:
-  - La serra è un edificio in muratura con due torri merlate e un volume vetrato, che serviva a ricoverare agrumi e piante esotiche. D'intesa con la Soprintendenza la muratura è a faccia vista e conserva tutte le tracce dell'intonaco originario, rosso mattone.
-  - I profili in acciaio di fine Ottocento sono rimasti al loro posto, affiancati da nuovi profili che portano i carichi. La copertura vetrata ha profili sottili in acciaio a taglio termico e parti apribili per regolare la temperatura. Tutti i metalli hanno una finitura opaca ferro-micacea, simile a quella originaria.
+  - La serra è un edificio in muratura con due torri merlate e un volume vetrato, che serviva a ricoverare agrumi e piante esotiche. La muratura è a faccia vista e conserva tutte le tracce dell'intonaco originario, rosso mattone.
+  - Il progetto strutturale dell'ing. Chiara Antolini conserva al loro posto i profili in acciaio di fine Ottocento e li affianca con profili nuovi, che portano i carichi. La copertura vetrata ha profili sottili in acciaio a taglio termico e parti apribili per regolare la temperatura. Tutti i metalli hanno una finitura opaca ferro-micacea, simile a quella originaria.
   tuttoschermo:
   - img: ./img/q-serra-vista.jpg
     didascalia: La serra con la nuova copertura vetrata
 - titolo: Il gazebo neogotico
   testo:
-  - 'Nel punto più alto del parco il gazebo è un padiglione ottagonale con archi a sesto acuto, ispirato ai repertori di Johann Gottfried Grohmann (1805). La copertura a pagoda era crollata: il progetto ne ricostruisce geometria e volume con una struttura in acciaio e un manto in lamiera di rame, riconoscibili come nuovi.'
-  - Le murature in laterizio sono state restaurate con mattoni fatti a mano e calce naturale. I sedili sono completati in arenaria, di colore analogo agli originali.
+  - 'Nel punto più alto del parco il gazebo è un padiglione ottagonale con archi a sesto acuto, ispirato ai repertori di Johann Gottfried Grohmann (1805). La copertura a pagoda era crollata: il progetto ne ricostruisce geometria e volume con una struttura in acciaio e un manto in lamiera di rame, riconoscibili come nuovi secondo il principio della distinguibilità.'
+  - Le murature in laterizio sono state restaurate con mattoni fatti a mano e calce naturale.
   accanto:
   - img: ./img/q-gazebo.jpg
     didascalia: Il gazebo nel bosco
