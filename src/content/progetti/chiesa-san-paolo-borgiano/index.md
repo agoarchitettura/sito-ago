@@ -70,7 +70,7 @@ sezioni:
   - 'Oggi il campanile ha dentro di sé un presidio nuovo: un traliccio d''acciaio che sale dalla base alla cella campanaria, legato ai muri e invisibile dall''esterno. Fuori resta la pietra, con i giunti ripuliti in profondità e richiusi. In copertura sono stati rimessi i vecchi coppi.'
   tuttoschermo:
   - img: ./img/v-campanile.jpg
-    didascalia: 'Il campanile nel dicembre 2026 e la sezione: in blu il traliccio interno (progetto strutturale ing. Chiara Antolini)'
+    didascalia: 'Il campanile prima dei lavori e la sezione: in blu il traliccio interno (progetto strutturale ing. Chiara Antolini)'
     intera: true
 - titolo: I colori ritrovati
   testo:
