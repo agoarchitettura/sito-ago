@@ -5,8 +5,9 @@ import Base from '../layouts/Base.astro';
 import Foto from '../components/Foto.astro';
 import ProgettoCard from '../components/ProgettoCard.astro';
 import { leggi } from '../lib/dati';
+import { perOrdine } from '../lib/ordine';
 const h = leggi('home');
-const progetti = (await getCollection('progetti')).sort((a, b) => b.data.ordine - a.data.ordine);
+const progetti = (await getCollection('progetti')).sort(perOrdine);
 const evidenza = progetti.filter((p) => p.data.in_evidenza).slice(0, 5);
 const diapositive = progetti.flatMap((p) => p.data.carosello.map((img) => ({ img, p })));
 ---
@@ -14,7 +15,7 @@ const diapositive = progetti.flatMap((p) => p.data.carosello.map((img) => ({ img
   <section class="hero" aria-roledescription="carosello" aria-label="Progetti dello studio">
     <div class="slides" id="slides" data-base={base}>
       {diapositive.map((d, i) => (
-        <div class={`slide${i === 0 ? ' on' : ''}`} data-titolo={d.p.data.titolo} data-cat={d.p.data.categoria} data-slug={d.p.id}>
+        <div class={`slide${i === 0 ? ' on' : ''}`} data-titolo={d.p.data.titolo} data-cat={d.p.data.categoria} data-slug={d.p.id} data-stato={d.p.data.stato}>
           <Foto img={d.img} alt={`${d.p.data.titolo}, ${d.p.data.luogo}`} sizes="100vw" larghezze={[800, 1200, 1600, 2200]} caricamento={i === 0 ? 'eager' : 'lazy'} zoom={false} />
         </div>
       ))}
@@ -58,21 +59,24 @@ const diapositive = progetti.flatMap((p) => p.data.carosello.map((img) => ({ img
       var cur=0, timer=null;
       function mostra(n){
         cur=(n+s.length)%s.length;
+        [cur,(cur+1)%s.length].forEach(function(i){var im=s[i].querySelector('img'); if(im)im.loading='eager';}); // carica subito questa e la prossima
         s.forEach(function(el,i){el.classList.toggle('on',i===cur);});
         if(pn)[].forEach.call(pn.children,function(b,i){if(i===cur)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});
-        var d=s[cur].dataset; dida.innerHTML='<a href={u('/progetti/'+d.slug+'/')}>'+d.titolo+' · '+d.cat+'</a>';
+        var d=s[cur].dataset; dida.innerHTML='<a href="'+cs.dataset.base+'/progetti/'+d.slug+'/">'+d.titolo+' · '+d.cat+'</a>';
       }
       function fermo(){if(timer){clearInterval(timer);timer=null;}}
       function parti(){fermo(); if(s.length<2||matchMedia('(prefers-reduced-motion: reduce)').matches)return; timer=setInterval(function(){mostra(cur+1)},6500);}
       if(s.length>1){
-        // la prima immagine cambia a ogni visita, così non resta sempre la stessa
-        try{var k=parseInt(sessionStorage.getItem('ago-slide')||'-1',10); k=(isNaN(k)?-1:k)+1; sessionStorage.setItem('ago-slide',String(k)); cur=k%s.length;}catch(e){cur=Math.floor(Math.random()*s.length);}
+        // la prima immagine è a caso fra le opere realizzate o in costruzione: cambia a ogni visita
+        var n0=s.filter(function(el){return el.dataset.stato!=='Progetto';}).length||s.length; // stanno in testa all'elenco
+        cur=Math.floor(Math.random()*n0);
       }
       mostra(cur); parti();
       if(pn)pn.addEventListener('click',function(e){var i=[].indexOf.call(pn.children,e.target.closest('button'));if(i>=0){mostra(i);parti();}});
       var p=document.getElementById('prec'), n=document.getElementById('succ');
       if(p)p.onclick=function(){mostra(cur-1);parti();}; if(n)n.onclick=function(){mostra(cur+1);parti();};
-      var h=document.querySelector('.hero'); h.addEventListener('mouseenter',fermo); h.addEventListener('mouseleave',parti); h.addEventListener('focusin',fermo); h.addEventListener('focusout',parti);
+      // pausa solo sopra i comandi: la foto occupa quasi tutto lo schermo e il mouse ci sta sempre sopra
+      var h=document.querySelector('.hero .cr'); h.addEventListener('mouseenter',fermo); h.addEventListener('mouseleave',parti); h.addEventListener('focusin',fermo); h.addEventListener('focusout',parti);
     })();
   </script>
 </Base>

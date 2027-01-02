@@ -2,11 +2,12 @@
 import { u } from '../../lib/url';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { perOrdine } from '../../lib/ordine';
 import { categorieDi } from '../../lib/categorie';
 import Foto from '../../components/Foto.astro';
 import ProgettoCard from '../../components/ProgettoCard.astro';
-const progetti = (await getCollection('progetti')).sort((a, b) => b.data.ordine - a.data.ordine);
-const primo = progetti[0]; // il più recente (numero di commessa più alto)
+const progetti = (await getCollection('progetti')).sort(perOrdine);
+const primo = progetti[0]; // l'opera realizzata o in costruzione più recente
 const resto = progetti.filter((p) => p !== primo);
 const categorie = [...new Set(progetti.flatMap((p) => categorieDi(p.data)))];
 ---

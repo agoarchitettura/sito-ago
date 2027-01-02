@@ -1,4 +1,5 @@
 ---
+import { perOrdine } from '../../lib/ordine';
 import { categorieDi } from '../../lib/categorie';
 import { u } from '../../lib/url';
 import { conLink } from '../../lib/testo';
@@ -7,7 +8,7 @@ import Base from '../../layouts/Base.astro';
 import Foto from '../../components/Foto.astro';
 
 export async function getStaticPaths() {
-  const tutti = (await getCollection('progetti')).sort((a, b) => b.data.ordine - a.data.ordine);
+  const tutti = (await getCollection('progetti')).sort(perOrdine);
   return tutti.map((p, i) => ({
     params: { slug: p.id },
     props: { p, slug: tutti.map((x) => x.id), prec: tutti[(i + tutti.length - 1) % tutti.length], succ: tutti[(i + 1) % tutti.length] },

@@ -53,8 +53,11 @@ h3{font-size:1.35rem}
 .hero .wrap{z-index:2}
 .cr{display:flex;align-items:center;gap:.9rem;margin-top:2rem;font-family:var(--mono);font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase}
 .cr a{color:var(--su-scuro);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4)}
-.cr .punti{display:flex;gap:.4rem;margin-left:auto}
-.cr .punti button{width:1.6rem;height:.3rem;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
+.cr #didascalia{white-space:nowrap}
+.cr .frecce{display:flex;gap:.4rem;flex:none}
+.cr .punti{display:flex;gap:.3rem;margin-left:auto;flex:0 1 26rem;min-width:0}
+@media(max-width:56rem){.cr{justify-content:space-between}.cr #didascalia{white-space:normal}.cr .punti{display:none}}
+.cr .punti button{flex:1 1 0;min-width:0;height:.3rem;border:0;padding:0;background:rgba(255,255,255,.35);cursor:pointer}
 .cr .punti button[aria-current="true"]{background:#fff}
 .cr .frecce button{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;width:2rem;height:2rem;cursor:pointer;font-size:1rem;line-height:1}
 .cr .frecce button:hover{background:rgba(255,255,255,.15)}
